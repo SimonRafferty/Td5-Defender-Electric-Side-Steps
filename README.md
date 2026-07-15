@@ -10,6 +10,7 @@ The files attached include a STEP file for the assembly as well as all the indiv
 I've released this under an MIT Licence, meaning you can do what you like with it, including selling it commercially so long as you credit me (Simon Rafferty) and link to this repo.
 
 The Fastener part numbers are from Orbital Fasteners: https://www.orbitalfasteners.co.uk
+
 **Bill of Materials:**
 * 1 Set of Laser Cut & Folded parts
 * 1 Pair of 2 Pin Nissan Front Window Motors: https://www.aliexpress.com/item/1005010042490887.html
