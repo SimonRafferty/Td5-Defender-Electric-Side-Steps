@@ -5,7 +5,9 @@ Here's a video of the operation: https://www.youtube.com/watch?v=YscIpvaFIHY
 
 They are made from Laser-Cut 304 Stainless Steel and use IGUS Flanged Bushes as bearings (available from RS).
 
-The files attached include a STEP file for the assembly as well as all the individual parts.  If you upload the STEP files to a service such as Fractory in the UK, they will give you an immediate price.  It will report a folding error with a couple of the parts.  You can ignore these as it's due to holes being too close to folds.  The holes that cause a problem are the treads on the step - so they are don't need to be perfect slots.
+The files attached include a STEP file for the assembly as well as all the individual parts.  If you upload the STEP files to a service such as Fractory https://fractory.com/ in the UK, they will give you an immediate price.  It will report a folding error with a couple of the parts.  You can ignore these as it's due to holes being too close to folds.  The holes that cause a problem are the treads on the step - so they are don't need to be perfect slots.
+
+Flat parts are saved as DXF while folded parts as STEP - make sure you get both types cut & folded
 
 I've released this under an MIT Licence, meaning you can do what you like with it, including selling it commercially so long as you credit me (Simon Rafferty) and link to this repo.
 
