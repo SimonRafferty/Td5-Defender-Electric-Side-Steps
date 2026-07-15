@@ -15,6 +15,7 @@ The Fastener part numbers are from Orbital Fasteners: https://www.orbitalfastene
 * 1 Set of Laser Cut & Folded parts
 * 1 Pair of 2 Pin Nissan Front Window Motors: https://www.aliexpress.com/item/1005010042490887.html
 * 2 Hyundai 6098-0135 Connectors for Window Motors: https://www.aliexpress.com/item/1005005929390466.html
+* 16 IGUS WFM-0810-04 Ribopolymer Bushes: https://uk.rs-online.com/web/p/plain-bearings/2724551
 * 20 x M8x20 A4 Button Head Screws: 5520460
 * 8  x M6x20 A4 Button Head Screws: 5520330
 * 10 x M6x16 A4 CSK Screws: 5500370
@@ -44,7 +45,10 @@ You will need one of these in line with each motor:  https://oshwlab.com/simonra
 
 **Control Method B (Interior Light)**
 Alternatively, the steps can be controlled by the interior light.  When the light switches on, it starts a 3 second timer and powers both motors through 5A PTC Current Limeters in one direction.  When the light switches off, it powers the motors for 3 seconds in the opposite direction.
+
 I tapped into the wire to one of my door switches which travels up the A pillar and comes out inside either wing.  I connected that to the trigger input.
 The circuit is **NOT WATERPROOF** so needs to be placed somewhere protected from moisture.  Inside the dash binacle is an option.
 See here for details: https://oshwlab.com/simonrafferty/side-step-controller
 The oshwlab listing contains three versions of the controller.  The simple (above) this one, and another with 2 fuses on a single board as a 3rd option.
+
+You are probably thinking the IGUS Polymer bushes are a bit expensive at about £0.50 each, hey, I could 3D print some for almost nothing.  You could, but my experience says these are worth the cost.  They survive long term in wet mud which will destroy any other plastic or metal bushing super quick.  Your choice though!
