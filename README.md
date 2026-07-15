@@ -22,9 +22,13 @@ The Fastener part numbers are from Orbital Fasteners: https://www.orbitalfastene
 * 20 x M6 Form C Washers: 3231010
 * 20 x M8 Nyloc Nuts A4:  2441020
 * 10 x M6 Nyloc Nuts A4: 2441010
+ 
 *Either:*
+
 * 2 x M6x100 A4 Button Head Screws: 5520430
+  
 *Or:*
+
 * 2 x M6x20 A4 Button Head Screws: 5520330
 * 2 x M6 Riv-Nuts: 1641095
 
