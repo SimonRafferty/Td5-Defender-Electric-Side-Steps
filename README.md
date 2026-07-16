@@ -1,5 +1,5 @@
 # Td5-Defender-Electric-Side-Steps
-Will fit any model which does NOT have an underseat tank - Td5, Tdci and I suspect any 110 / 127 / 130
+Will fit any model which does NOT have an underseat tank - Td5, Tdci and I suspect any 110 / 127 / 130.  It may also clash with side bars / rock sliders if they extend down or inward towards the chassis than a standard sill.  A standard sill is 73mm tall and 14mm deep.
 
 Here's a video of the operation: https://www.youtube.com/watch?v=YscIpvaFIHY
 
